@@ -1,0 +1,422 @@
+
+body{
+    font-family:'Inter',sans-serif;
+    background:white;;
+    color:#000000;
+}
+
+
+/* Navbar */
+
+.navbar{
+    width:100%;
+    height:80px;
+    background:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0px 20px;
+}
+ 
+.logo{
+    align-items:center;
+} 
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+
+nav a{
+    text-decoration:none;
+    color:#444;
+    font-size:15px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#000;
+}
+
+.btn{
+    text-decoration:none;
+    background:#1f4ed8;
+    color:#fff;
+    padding:12px 26px;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+
+}
+
+.btn:hover{
+    background:#183cb3;
+}
+
+
+/* Hero  sectionns*/
+
+.hero-content{
+    background:url("./banner.jpg") center center/cover no-repeat;
+    width: 100%;
+    position:relative;
+    z-index:2; 
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:#fff;
+    padding:20px;
+}
+
+.hero-content h1{
+    font-size:68px;
+    margin-bottom:20px;
+    font-weight:700
+
+}
+.hero-content p{
+    max-width:700px;
+    font-size:18px;
+    margin-top: 10px;
+    margin-bottom:200px;
+}
+
+
+.hero-btn{
+    display:inline-block;
+    padding:12px 35px;
+    background:#2563eb;
+    color:#fff;
+    text-decoration:none;
+    border-radius:12px;
+    font-size:14px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+
+.hero-btn:hover{
+    background:#1d4ed8;
+}
+/* Meet the speakers */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+.speakers{
+    width:80%;
+    margin:60px auto;
+}
+
+.speakers h1{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:40px;
+}
+
+.speaker-container{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow: auto;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+}
+
+.content{
+    padding:18px;
+}
+
+.category{
+    color:#3b82f6;
+    font-size:15px;
+    text-transform:uppercase;
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.content h3{
+    margin-bottom:8px;
+}
+
+.content p{
+    color:#666;
+}
+
+
+/* ---------- Pricing ---------- */
+
+.pricing{
+    width:90%;
+    margin:80px auto;
+    text-align:center;
+}
+
+.pricing h1{
+    font-size:42px;
+}
+
+.subtitle{
+    color:#666;
+    margin:15px 0 40px;
+}
+
+.pricing-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.price-card{
+    width:320px;
+    background:white;
+    border-radius:12px;
+    padding:30px;
+    text-align:left;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.price-card h4{
+    color:#888;
+    margin-bottom:15px;
+}
+
+.price-card h2{
+    font-size:42px;
+}
+
+.price-card p{
+    color:#666;
+    margin-bottom:20px;
+}
+
+.price-card ul{
+    list-style:none;
+    margin-bottom:25px;
+}
+
+.price-card ul li{
+    margin:12px 0;
+    color:#444;
+}
+
+.price-card button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:white;
+    border:2px solid #3b82f6;
+    color:#3b82f6;
+    font-weight:bold;
+}
+/* Highlighted Pro Card */
+.active{
+    background:#0f172a;
+    color:white;
+}
+
+.active p,
+.active li,
+.active h4{
+    color:#ddd;
+}
+
+.active button{
+    background:#2563eb;
+    color:white;
+    border:none;
+}
+
+.price-card button:hover{
+    opacity:.9;
+}
+
+
+/* Schedule Section */
+
+.schedule-section {
+    padding: 90px 20px;
+    background: #f8fafc;
+}
+
+.schedule-section .container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    color: #111827;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.section-title p {
+    color: #6b7280;
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* Table */
+
+.schedule-table {
+    overflow-x: auto;
+}
+
+.schedule-table table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.schedule-table thead {
+    background: #2563eb;
+    color: white;
+}
+
+.schedule-table th,
+.schedule-table td {
+    padding: 20px;
+    text-align: center;
+}
+
+.schedule-table th {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.schedule-table td {
+    font-size: 16px;
+    color: #374151;
+}
+
+.schedule-table tbody tr {
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.schedule-table tbody tr:last-child {
+    border-bottom: none;
+}
+
+.schedule-table tbody tr:hover {
+    background: #eff6ff;
+    transition: .3s;
+}
+
+/* Button */
+
+.schedule-btn {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: #2563eb;
+    color: #fff;
+    padding: 15px 40px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(37,99,235,.3);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .section-title h2 {
+        font-size: 32px;
+    }
+
+    .section-title p {
+        font-size: 16px;
+    }
+
+    .schedule-table th,
+    .schedule-table td {
+        padding: 14px;
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        width: 100%;
+        max-width: 320px;
+    }
+
+}
+/* footer section */
+
+.footer{
+    background-color: #090909;
+    color: white;
+    padding: 20px;
+}
+
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img{
+    width: 150px;
+    height: 50px;
+}
+
+.social-links a{
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+}
+
+.footer hr{
+    margin: 20px 0;
+}
+
+.footer p{
+    text-align: center;
+}
